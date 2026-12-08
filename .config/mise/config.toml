@@ -46,7 +46,7 @@ builtin = "history-watch"
 "brew:starship" = "latest"
 "brew:stow" = "latest"
 "brew:telnet" = "latest"
-"brew:tmux" = { os = "macos" , version = "latest" }
+"brew:tmux" = { os = "macos", version = "latest" }
 "brew:tree" = "latest"
 "brew:unzip" = "latest"
 "brew:watchman" = "latest"
@@ -54,6 +54,7 @@ builtin = "history-watch"
 "brew:xcodesorg/made/xcodes" = "latest"
 "brew:zoxide" = "latest"
 "brew:zplug" = "latest"
+"brew:ardia-browser/tap/ardia" = "latest"
 "brew-cask:1password" = "latest"
 "brew-cask:arc" = "latest"
 "brew-cask:android-cli" = "latest"
@@ -72,18 +73,33 @@ builtin = "history-watch"
 "brew-cask:tailscale-app" = "latest"
 "brew-cask:the-unarchiver" = "latest"
 "brew-cask:transmission" = "latest"
-"mas:497799835" = "latest" # Xcode
-"mas:1037126344" = "latest" # Apple Configurator
-"mas:1450874784" = "latest" # Transporter
+"brew-cask:zed" = "latest"
+"mas:497799835" = "latest"                         # Xcode
+"mas:1037126344" = "latest"                        # Apple Configurator
+"mas:1450874784" = "latest"                        # Transporter
 
 [bootstrap.brew.taps]
 "facebook/fb" = "https://github.com/facebook/homebrew-fb.git"
 
 [bootstrap.settings.macos.login_items]
-apps = ["/Applications/1Password.app", "/Applications/CleanShot X.app", "/Applications/Expo Orbit.app", "/Applications/Raycast.app", "/Applications/Rectangle.app", "/Applications/Tailscale.app"]
+apps = [
+    "/Applications/1Password.app",
+    "/Applications/CleanShot X.app",
+    "/Applications/Expo Orbit.app",
+    "/Applications/Raycast.app",
+    "/Applications/Rectangle.app",
+    "/Applications/Tailscale.app",
+]
 
 [bootstrap.settings.macos.dock]
-apps = ["/Applications/Messages.app", "/Applications/Arc.app", "/Applications/cmux.app", "/Applications/Cursor.app", "/Applications/Tailscale.app", "/Applications/Slack.app"]
+apps = [
+    "/Applications/Messages.app",
+    "/Applications/Arc.app",
+    "/Applications/cmux.app",
+    "/Applications/Cursor.app",
+    "/Applications/Tailscale.app",
+    "/Applications/Slack.app",
+]
 autohide = true
 autohide_delay = 0
 autohide_time_modifier = 0

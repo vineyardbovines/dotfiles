@@ -54,14 +54,15 @@ builtin = "history-watch"
 "brew:zoxide" = "latest"
 "brew:zplug" = "latest"
 "brew:ardia-browser/tap/ardia" = "latest"
+"brew-cask:anomalyco/tap/hex" = "latest"
 "brew-cask:1password" = "latest"
-"brew-cask:arc" = "latest"
 "brew-cask:android-cli" = "latest"
 "brew-cask:cleanshot" = "latest"
 "brew-cask:expo-orbit" = "latest"
 "brew-cask:google-chrome" = "latest"
 "brew-cask:raycast" = "latest"
 "brew-cask:rectangle" = "latest"
+"brew-cask:rex" = "latest"
 "brew-cask:sf-symbols" = "latest"
 "brew-cask:slack" = "latest"
 "brew-cask:spotify" = "latest"
@@ -69,9 +70,10 @@ builtin = "history-watch"
 "brew-cask:the-unarchiver" = "latest"
 "brew-cask:transmission" = "latest"
 "brew-cask:zed" = "latest"
-"mas:497799835" = "latest"                         # Xcode
-"mas:1037126344" = "latest"                        # Apple Configurator
-"mas:1450874784" = "latest"                        # Transporter
+"mas:497799835" = "latest"                  # Xcode
+"mas:1037126344" = "latest"                 # Apple Configurator
+"mas:1450874784" = "latest"                 # Transporter
+"mas:937984704" = "latest"                  # Amphetamine
 
 [bootstrap.brew.taps]
 "facebook/fb" = "https://github.com/facebook/homebrew-fb.git"
@@ -79,8 +81,10 @@ builtin = "history-watch"
 [bootstrap.settings.macos.login_items]
 apps = [
     "/Applications/1Password.app",
+    "/Applications/Amphetamine.app",
     "/Applications/CleanShot X.app",
     "/Applications/Expo Orbit.app",
+    "/Applications/Hex.app",
     "/Applications/Raycast.app",
     "/Applications/Rectangle.app",
     "/Applications/Tailscale.app",
@@ -90,6 +94,7 @@ apps = [
 apps = [
     "/Applications/Messages.app",
     "/Applications/Ardia.app",
+    "/Applications/Rex.app",
 ]
 autohide = true
 autohide_delay = 0

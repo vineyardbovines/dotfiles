@@ -31,14 +31,13 @@ builtin = "history-watch"
 "brew:graphviz" = "latest"
 "brew:grep" = "latest"
 "brew:gzip" = "latest"
-"brew:herdr" = "latest"
 "brew:facebook/fb/idb-companion" = "latest"
 "brew:jq" = "latest"
 "brew:less" = "latest"
 "brew:mas" = "latest"
 "brew:moreutils" = "latest"
 "brew:neovim" = "latest"
-"brew:opencode" = "latest"
+"brew:anomalyco/tap/opencode-v2" = "latest"
 "brew:openssh" = "latest"
 "brew:rename" = "latest"
 "brew:ripgrep" = "latest"
@@ -46,7 +45,7 @@ builtin = "history-watch"
 "brew:starship" = "latest"
 "brew:stow" = "latest"
 "brew:telnet" = "latest"
-"brew:tmux" = { os = "macos", version = "latest" }
+"brew:temporal" = "latest"
 "brew:tree" = "latest"
 "brew:unzip" = "latest"
 "brew:watchman" = "latest"
@@ -59,11 +58,7 @@ builtin = "history-watch"
 "brew-cask:arc" = "latest"
 "brew-cask:android-cli" = "latest"
 "brew-cask:cleanshot" = "latest"
-"brew-cask:cmux" = "latest"
-"brew-cask:cursor" = "latest"
 "brew-cask:expo-orbit" = "latest"
-"brew-cask:font-hack" = "latest"
-"brew-cask:font-hack-nerd-font" = "latest"
 "brew-cask:google-chrome" = "latest"
 "brew-cask:raycast" = "latest"
 "brew-cask:rectangle" = "latest"
@@ -94,11 +89,7 @@ apps = [
 [bootstrap.settings.macos.dock]
 apps = [
     "/Applications/Messages.app",
-    "/Applications/Arc.app",
-    "/Applications/cmux.app",
-    "/Applications/Cursor.app",
-    "/Applications/Tailscale.app",
-    "/Applications/Slack.app",
+    "/Applications/Ardia.app",
 ]
 autohide = true
 autohide_delay = 0

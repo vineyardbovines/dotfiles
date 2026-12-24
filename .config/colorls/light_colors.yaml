@@ -1,0 +1,49 @@
+# Catppuccin Latte
+# https://catppuccin.com/palette/
+
+# Main Colors
+unrecognized_file: "#fe640b" # peach
+recognized_file: "#7287fd" # lavender
+executable_file: "#40a02b" # green
+dir: "#1e66f5" # blue
+
+# Link
+dead_link: "#d20f39" # red
+link: "#179299" # teal
+
+# Special Files
+socket: "#04a5e5" # sky
+blockdev: "#04a5e5" # sky
+chardev: "#04a5e5" # sky
+
+# Access Modes
+write: "#8839ef" # mauve
+read: "#40a02b" # green
+exec: "#fab387" # peach
+no_access: "#e64553" # maroon
+
+# Age
+day_old: "#04a5e5" # sky
+hour_old: "#40a02b" # green
+no_modifier: "#9ca0b0" # overlay0
+
+# File Size
+file_large: "#fe640b" # peach
+file_medium: "#df8e1d" # yellow
+file_small: "#dc8a78" # rosewater
+
+# Random
+report: "#7287fd" # lavender
+user: "#8839ef" # mauve
+tree: "#1e66f5" # blue
+empty: "#df8e1d" # yellow
+error: "#e64553" # maroon
+normal: "#9ca0b0" # overlay0
+inode: "#8839ef" # mauve
+
+# Git
+addition: "#40a02b" # green
+modification: "#df8e1d" # yellow
+deletion: "#d20f39" # red
+untracked: "#fe640b" # peach
+unchanged: "#179299" # teal

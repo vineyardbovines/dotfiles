@@ -1,7 +1,6 @@
 #!/bin/zsh
 
 PATH=$PATH:/opt/homebrew/bin
-export PATH="$HOME/.local/bin:$PATH"
 
 # prefer US English & utf-8
 export LC_ALL="en_US.UTF-8"
@@ -9,7 +8,7 @@ export LANG="en_US"
 
 # avoid issues with `gpg` from homebrew
 # https://stackoverflow.com/a/42265848/96656
-export GPG_TTY=$(tty)
+[[ -t 0 ]] && export GPG_TTY="$(tty)"
 
 # plugins
 source ~/.zplug/init.zsh
@@ -36,3 +35,7 @@ eval "$(direnv hook zsh)"
 eval "$(zoxide init zsh)"
 eval "$(starship init zsh)"
 eval "$(mise activate zsh)"
+
+if [[ -r "$HOME/.zshrc.local" ]]; then
+  source "$HOME/.zshrc.local"
+fi

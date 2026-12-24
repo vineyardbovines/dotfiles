@@ -1,0 +1,4 @@
+.DS_Store
+*.local.zsh
+*.local.toml
+.config/gh/hosts.yml

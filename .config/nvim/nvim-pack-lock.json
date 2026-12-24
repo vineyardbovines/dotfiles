@@ -1,0 +1,12 @@
+{
+  "plugins": {
+    "netrw.nvim": {
+      "rev": "3daee12345d45cd2804a3ae3a31c1f747fdeb54a",
+      "src": "https://github.com/prichrd/netrw.nvim"
+    },
+    "nvim-web-devicons": {
+      "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
+      "src": "https://github.com/nvim-tree/nvim-web-devicons"
+    }
+  }
+}

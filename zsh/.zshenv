@@ -1,4 +1,6 @@
-#!/bin/sh
+#!/bin/zsh
+
+export PATH="$HOME/.local/bin:$PATH"
 
 # set language
 if [[ -z "$LANG" ]]; then
@@ -35,4 +37,8 @@ if [[ -d "$TMPDIR" ]]; then
     if [[ ! -d "$TMPPREFIX" ]]; then
         mkdir -p "$TMPPREFIX"
     fi
+fi
+
+if [[ -r "$HOME/.zshenv.local" ]]; then
+  source "$HOME/.zshenv.local"
 fi

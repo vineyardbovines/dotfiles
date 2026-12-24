@@ -1,4 +1,5 @@
 command_timeout = 5000000
+scan_timeout = 500
 
 [character]
 success_symbol = '[❯](bold green)'

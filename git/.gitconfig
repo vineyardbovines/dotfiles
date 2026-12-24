@@ -1,9 +1,5 @@
-[include]
-  path = ~/.gitconfig.local
-
 [core]
   editor = $EDITOR
-  excludesfile = ~/.gitignore
   ignorecase = false
   abbrev = 12
 
@@ -54,3 +50,6 @@
 	smudge = git-lfs smudge -- %f
 	process = git-lfs filter-process
 	required = true
+
+[include]
+  path = ~/.gitconfig.local

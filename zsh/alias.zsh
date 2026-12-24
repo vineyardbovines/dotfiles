@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/zsh
 
 ##
 # laziness and shortcuts
@@ -11,7 +11,6 @@ alias gb="git branch"
 alias gm="git merge"
 alias gmc="git merge --continue"
 alias gma="git merge --abort"
-alias gpl="git pull"
 alias gp="git push"
 alias gcl="git clone"
 alias gch="git checkout"
@@ -21,32 +20,7 @@ alias gst="git stash"
 alias gsa="git stash apply"
 alias gsd="git stash drop"
 alias gd="git diff"
-alias gra="git remote add"
-
-# open merge conflicts in cursor
-alias gitfix="git diff --name-only | uniq | xargs cursor"
-
-# clean local branches
-alias gitclean="git branch -d `git branch --merged | grep -v '^*' | grep -v 'master' | tr -d '\n'`"
-
-# copy branch name to clipboard
-alias gitcpb="git rev-parse --abbrev-ref HEAD | tr -d '\n' | tr -d ' ' | pbcopy"
-
-# generate gitignore
-alias gitignore="curl -L -s https://www.gitignore.io/api/$@"
-alias gi="gitignore"
-
-# nuke a branch locally and on remote
-alias gitnuke="git branch -D $1 && git push origin :$1"
-
-# rename a branch and update it
-alias gitrename="git branch -m $1 $2 && git push origin :$1 $2 && git push origin -u $2"
-
-# setup a branch to track a remote branch
-alias gittrack="git branch $1 --set-upstream-to origin/$1"
-
-# show diff of unpushed changes
-alias gitunpushed="git diff origin/$(git rev-parse --abbrev-ref HEAD)..HEAD"
+source "${0:A:h}/plugins/git.zsh"
 
 alias cp="cp -i"
 alias mv="mv -i"
@@ -64,19 +38,13 @@ alias bye="sudo shutdown -h now"
 alias restart="sudo shutdown -r now"
 alias get="curl -O -L"
 alias reload="exec zsh"
-alias size="gsize"
-alias strings="gstrings" # lol
-alias cat="bat --plain --paging=never"
-alias ls="echo; colorls -A --group-directories-first"
 alias time="gtime"
 alias which="gwhich"
-alias diff="gdiff"
-alias size="gsize"
-alias strings="gstrings" # lol
 alias cat="ccat"
 
-# remove cached xcode build data
 alias xcodepurge="rm -rf ~/Library/Developer/Xcode/DerivedData"
+alias androidpurge='rm -rf -- "${GRADLE_USER_HOME:-$HOME/.gradle}/caches" "${ANDROID_USER_HOME:-$HOME/.android}/cache"'
+alias mobilepurge='xcodepurge && androidpurge'
 
 # create a directory and cd into it
 take() {
@@ -85,26 +53,18 @@ take() {
 }
 alias tk="take"
 
-# go back X number of directories
+# Go up one directory by default, or N levels with "up N".
 up() {
-    local cdir="$(pwd)"
-    if [[ "${1}" == "" ]]; then
-        cdir="$(dirname) "${cdir}")"
-    elif ! [[ "${1}" =~ ^[0-9]+$ ]]; then
-        echo "🛂  Arg must be a number"
-    elif ! [[ "${1}" -gt "0" ]]; then
-        echo "a POSITIVE number"
-    else
-        for i in {1..${1}}; do
-            local ncdir="$(dirname "${cdir}")"
-            if [[ "${cdir}" == "${ncdir}" ]]; then
-                break
-            else
-                cdir="${ncdir}"
-            fi
-        done
+    local levels=${1-1} target="$PWD"
+    if (( $# > 1 )) || [[ ! $levels =~ ^[1-9][0-9]*$ ]]; then
+        echo 'Usage: up [positive integer]' >&2
+        return 2
     fi
-    cd "${cdir}"
+    while (( levels > 0 )) && [[ $target != / ]]; do
+        target=${target:h}
+        (( --levels )) || break
+    done
+    cd -- "$target"
 }
 
 # find and kill a process on a given port
@@ -115,9 +75,6 @@ killport() {
     # SIGKILL stragglers
     lsof -ti tcp:"$1" | xargs kill -9 2>/dev/null
 }
-
-# lock screen when going afk
-alias afk="/System/Library/CoreServices/Menu\ Extras/User.menu/Contents/Resources/CGSession -suspend"
 
 # mute
 alias stfu="osascript -e 'set volume output muted true'"

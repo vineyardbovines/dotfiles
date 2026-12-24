@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/zsh
 
 # Homebrew
 export PATH="/opt/homebrew/bin:/opt/homebrew/sbin:$PATH"
@@ -20,7 +20,7 @@ export PATH="/opt/homebrew/opt/gzip/bin:$PATH"
 
 # fzf with ripgrep
 source <(fzf --zsh)
-export RIPGREP_CONFIG_PATH="$HOME/.rgrc"
+[[ -f "$HOME/.rgrc" ]] && export RIPGREP_CONFIG_PATH="$HOME/.rgrc"
 export FZF_DEFAULT_COMMAND='rg --files --hidden --follow --smart-case --glob "!.git/*" --glob "!node_modules/*"'
 
 # Python

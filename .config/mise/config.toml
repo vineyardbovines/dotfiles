@@ -1,7 +1,3 @@
-[dotfiles]
-"~/.zshrc" = { mode = "track" }
-"~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"' }
-
 [bootstrap.repos]
 "~/dotfiles" = { url = "git@github.com:vineyardbovines/dotfiles.git" }
 
@@ -52,14 +48,15 @@ builtin = "history-watch"
 "brew:wget" = "latest"
 "brew:xcodesorg/made/xcodes" = "latest"
 "brew:zoxide" = "latest"
-"brew:zplug" = "latest"
 "brew:ardia-browser/tap/ardia" = "latest"
 "brew-cask:anomalyco/tap/hex" = "latest"
 "brew-cask:1password" = "latest"
 "brew-cask:android-cli" = "latest"
 "brew-cask:cleanshot" = "latest"
 "brew-cask:expo-orbit" = "latest"
+"brew-cask:font-hack-nerd-font" = "latest"
 "brew-cask:google-chrome" = "latest"
+"brew-cask:hyperframes" = "latest"
 "brew-cask:raycast" = "latest"
 "brew-cask:rectangle" = "latest"
 "brew-cask:rex" = "latest"
@@ -150,9 +147,6 @@ DSDontWriteUSBStores = true
 [bootstrap.settings.macos.defaults."com.apple.screencapture"]
 type = "png"
 
-[bootstrap.mise_shell_activate]
-zsh = true
-
 [bootstrap.settings.macos.defaults."com.apple.WindowManager"]
 GloballyEnabled = false
 EnableStandardClickToShowDesktop = false
@@ -167,7 +161,8 @@ bun = "latest"
 pnpm = "latest"
 go = "latest"
 protoc = "latest"
-ruby = "3.4"
+# Install into this Ruby so macOS's system gem cannot pick up colorls.
+ruby = { version = "3.4", postinstall = "gem install --conservative --no-document colorls" }
 python = "3.14"
 java = "temurin-17"
 rust = "stable"

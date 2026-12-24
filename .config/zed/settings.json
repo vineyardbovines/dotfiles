@@ -1,0 +1,73 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "cli_default_open_behavior": "existing_window",
+  "theme": {
+    "mode": "dark",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Mocha",
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Mocha",
+  },
+  "buffer_font_family": "Hack Nerd Font",
+  "buffer_font_fallbacks": ["monospace"],
+  "buffer_font_size": 15.0,
+  "buffer_font_weight": 500,
+  "ui_font_family": "SF Pro Text",
+  "ui_font_weight": 500.0,
+  "ui_font_size": 16,
+  "agent_ui_font_family": "Hack Nerd Font",
+  "markdown_preview": {
+    "code_font_family": "Hack Nerd Font",
+  },
+  "cursor_shape": "bar",
+  "cursor_blink": true,
+  "project_panel": {
+    "dock": "left",
+  },
+  "tabs": {
+    "file_icons": false,
+    "git_status": true,
+  },
+  "git": {
+    "date_format": "locale",
+  },
+  "proxy": "",
+  "agent": {
+    "threads_sidebar": {
+      "auto_open": false,
+      "position": "right",
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "agent_servers": {
+    "codex-acp": {
+      "type": "registry",
+    },
+    "claude-acp": {
+      "type": "registry",
+    },
+  },
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "minimap": {
+    "show": "always",
+  },
+  "file_scan_exclusions": ["**/node_modules", "..."],
+  "linked_edits": true,
+  "format_on_save": "on",
+  "hard_tabs": false,
+  "tab_size": 2,
+  "base_keymap": "VSCode",
+}
